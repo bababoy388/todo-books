@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "title": "Python Learning",
+        "author": "No name",
+        "pages": 250,
+        "photo": "fa47f122-61e8-4c96-9283-09e3c10bf60d.PNG"
+    },
+    {
+        "id": 2,
+        "title": "Book",
+        "author": "No name",
+        "pages": 800,
+        "photo": "string"
+    }
+]

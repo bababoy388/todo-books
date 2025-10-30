@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "username": "CocoJambo",
+        "password": "$2b$12$BYgrvGU5a7bIQ6lzpS6TOOgvMN8EBWREacaEMvNIl5CT5f46MEwIy",
+        "email": null,
+        "book": "b37976f6-d878-4caa-9300-a8efeb668728"
+    },
+    {
+        "id": 0,
+        "username": "CocoJambo1",
+        "password": "$2b$12$/NCeGKhhMN/WxA5/4qxZt.15/C3xT4yRLXMlU3dyDJJme5Z7BKfb.",
+        "email": "string",
+        "book": "725b208b-1ee9-4721-b311-bc026e1375ad"
+    }
+]
